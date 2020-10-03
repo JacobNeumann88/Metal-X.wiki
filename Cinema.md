@@ -71,3 +71,48 @@ Daryl: "What got knocked out"
 Computer: "My sensors are damaged, you will have to look yourself"
 
 Daryl: "Thanks computer.
+
+Daryl exits ship and begins ship examination.
+
+Daryl: " looks like I'll need a whole new wing, with a little love and gear rotation system I can fix the thruster, the engine needs a new focal prism and a way to jump start the fusion reaction" 
+
+Computer: " A sizeable nuclear fission reaction could start the engine"
+
+Daryl: " Ok, now were am I gonna find these parts?"
+
+Computer: "Creating uplink to earth's satalite system, scanning earths internet network. Parts located, uploading coordinates via neural link"
+
+Camel wonders to Daryl's ship.
+
+Daryl: "What is this?"
+
+Computer: "I have identifed this as a camel, a species subservent to the human race."
+
+Camel licks Daryl
+
+Daryl: "Well Hello Sir Camel"
+
+Daryl licks camel back
+
+Camels face starts to melt and dies.
+
+Daryl: "OMG is it supposed to do that"
+
+Computer: "No Daryl. It appears the molecular structure of your saliva is corrosive to matter on earth.
+
+Daryl mumbles and apology to the camel
+
+Helicopter noise
+
+Daryl: "Now what is that"
+
+Computer: "Located several incoming human flying machines"
+
+Daryl: "I'm saved, they must have sent a rescue party"
+
+Helicopters land on all sides of Daryl.
+
+Prez and military dudes exit choppers and walk towards Daryl
+
+Daryl: "Greetings Earthl-(Daryl passes out due to tranqulizer in the back)
+
