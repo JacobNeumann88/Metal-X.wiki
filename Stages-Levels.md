@@ -10,9 +10,9 @@ There will be five stages total:
   the camels interact the alien licks the camel back and to his surprise and apologetic dismay discovers that his mouth juices dissolve organic matter on 
   earth.
   end cinematics  
-  Begin tutorial
+  Begin tutorial:
   The alien is on the far left of the screen, the wrecked ship on the far right. The player is given the directional controls to walk towards the ship.
-  The player must then jump on the ship to get past it.
+  The player must then perform a series of jumps on the ship to get past it. Getting past the ship the alien is attacked by wild dogs and must defend itself crouching and spitting.
 2. Terrorists (Middle East): Escape from helicopter cinematic, followed by first level.
 3. Nazis (Germany): Flee on a train to Germany for special ship part. Lots of Nazis.
 4. Drug Cartel (Mexico): Takes a ship to Mexico to get other important space ship part. Lots of Fighting again.
