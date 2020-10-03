@@ -1,4 +1,4 @@
-## Enemy Types:
+## Types:
 - Nazis
 - Cartel (Drug Dealers)
 
