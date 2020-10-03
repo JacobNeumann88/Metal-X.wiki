@@ -2,6 +2,17 @@
 
 There will be five stages total:
 1. Intro: Ship crash-lands cinematic, followed by quick tutorial to assess ship damage.
+  Cinematics
+  After the landing the alien is extremely happy about being on earth, despite the condition of his ship. His ship sustained heavy damage and is 
+  currently 
+  not working. Fortunately the neural uplink to his ship is still active meets a camel for the first time. The camel licks the alien. Assuming this is 
+  how 
+  the camels interact the alien licks the camel back and to his surprise and apologetic dismay discovers that his mouth juices dissolve organic matter on 
+  earth.
+  end cinematics  
+  Begin tutorial
+  The alien is on the far left of the screen, the wrecked ship on the far right. The player is given the directional controls to walk towards the ship.
+  The player must then jump on the ship to get past it.
 2. Terrorists (Middle East): Escape from helicopter cinematic, followed by first level.
 3. Nazis (Germany): Flee on a train to Germany for special ship part. Lots of Nazis.
 4. Drug Cartel (Mexico): Takes a ship to Mexico to get other important space ship part. Lots of Fighting again.
