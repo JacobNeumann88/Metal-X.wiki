@@ -2,10 +2,10 @@
 
 There will be five stages total:
 1. Intro: Ship crash-lands cinematic, followed by quick tutorial to assess ship damage.
-  Cinematics
+  Cinematics:
   After the landing the alien is extremely happy about being on earth, despite the condition of his ship. His ship sustained heavy damage and is 
   currently 
-  not working. Fortunately the neural uplink to his ship is still active meets a camel for the first time. The camel licks the alien. Assuming this is 
+  not working. Fortunately the neural uplink to his ship is still active and from his ship he gets directions to the materials that are needed to repair his ship. After that the alien meets a camel for the first time. The camel licks the alien. Assuming this is 
   how 
   the camels interact the alien licks the camel back and to his surprise and apologetic dismay discovers that his mouth juices dissolve organic matter on 
   earth.
