@@ -1,15 +1,15 @@
 ## Donald Trump:
 
-Big boss. Giant head.
+Big boss. Giant head. (Final level)
 
 ## Cartel
 
-Big boss. Cartel in helicopter
+Big boss. Cartel in helicopter (Level three)
 
 ## Nazi
 
-Big boss. Robot Nazi
+Big boss. Robot Nazi (Level two)
 
 ## Terrorist  
 
-Big boss. Black robed terrorist.
+Big boss. Black robed terrorist. (Level one)
