@@ -1,7 +1,10 @@
 ## Types:
-- Nazis
-- Cartel Drug Dealers
-- Terrorists
-- Trump Supporters
-- Wild dogs
-- Spitting snakes
+- Wild dogs (Intro)
+- Spitting snakes, can spit in a full coil for a low shot, or extended for a high shot (Intro)
+- Terrorists knife wielding (Level 1)
+- Terrorists gun wielding (Level 1)
+- Terrorists Molotov cocktail throwing (Level 1)
+- Terrorists Suicided bomber (Level 1)
+- Nazis (Level 2)
+- Cartel Drug Dealers (Level 3)
+- Trump Supporters (Level 4)
