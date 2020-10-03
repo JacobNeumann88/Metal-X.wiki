@@ -1,4 +1,5 @@
 ## Types:
 - Nazis
-- Cartel (Drug Dealers)
-
+- Cartel Drug Dealers
+- Terrorists
+- Trump Supporters
