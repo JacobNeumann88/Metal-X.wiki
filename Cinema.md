@@ -4,23 +4,23 @@
 
 The alien is flying towards earth talking to it's alien spouse. 
 
-Alien:  "Honey I can see earth from here"
+Daryl:  "Honey I can see earth from here"
 
-Alien spouse: "Daryl I know your excited but I'm just a little worried about what you will find"
+Daryl spouse: "Daryl I know your excited but I'm just a little worried about what you will find"
 
-Alien " I know your worried but you heard the transmission we intercepted, they gonna make it great again"
+Daryl " I know your worried but you heard the transmission we intercepted, they gonna make it great again"
 
-Alien spouse: " That was over 3 years ago"
+Daryl spouse: " That was over 3 years ago"
 
-Alien: " Well I know you have your concerns, but I for one trust them and am excited for what our technology can offer them."
+Daryl: " Well I know you have your concerns, but I for one trust them and am excited for what our technology can offer them."
 
-Alien spouse: "Just be careful daryl, we don't know what these humans are capable of"
+Daryl spouse: "Just be careful daryl, we don't know what these humans are capable of"
 
 Computer: "Approaching earths atmosphere"
 
-Alien: "I will be, besides what's the worst that could happen, Oh! gotta go! about to enter the atmosphere!"
+Daryl: "I will be, besides what's the worst that could happen, Oh! gotta go! about to enter the atmosphere!"
 
-Alien spouse "I love....(fades to radio static)".
+Daryl spouse "I love....(fades to radio static)".
 
 Skip to president pumpkin head in the war room
 
@@ -30,11 +30,11 @@ Prez: " Shoot it down"
 
 Military dude: "getting target"
 
-Aid: "We're getting a transmission"
+Aid: "But Sir, We're getting a transmission"
 
 Prez: "I said open fire"
 
-Aid: "Were getting a transmission"
+Aid: "Air, it could be friendly"
 
 Military dude: "target acquired locking on"
 
