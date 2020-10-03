@@ -1,5 +1,3 @@
-## Boss Fights
-
-### Donald Trump:
+## Donald Trump:
 
 Big boss. Giant head.
