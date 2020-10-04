@@ -12,6 +12,10 @@ Big boss. Giant head. (Final level)
 
 Big boss. Cartel in helicopter (Level three)
 
+### Moves
+
+### Quotes
+
 ## Nazi
 
 Big boss. Robot Nazi (Level two)
@@ -19,6 +23,7 @@ Big boss. Robot Nazi (Level two)
 ## Terrorist  
 
 Big boss. Black robed terrorist. (Level one)
+
 
 ## Large wild dog
 
