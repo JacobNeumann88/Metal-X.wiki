@@ -7,7 +7,7 @@ Begin tutorial midway through part one of the introduction after being told to i
 
 The alien is on the far left of the screen, the wrecked transport vessel on the far right. The player is given the directional controls to walk towards the ship. The player must then perform a series of jumps from the left side of the ship to the right side to "inspect the ship"
 
-The cinema finishes
+The cinema resumes and finishes
 
 The tutorial is interrupted by part two of the cinematic introduction
 
