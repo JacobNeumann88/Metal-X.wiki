@@ -1,6 +1,6 @@
 ## The different Cinematic scenes throughout the game.
 
-##$# Introduction 
+### Introduction 
 
 The alien is flying towards earth talking to it's alien spouse. 
 
