@@ -8,6 +8,8 @@ Big boss. Giant head. (Final level)
 
 ### Quotes
 
+'I need loyalty, I expect loyalty!'
+
 ## Cartel
 
 Big boss. Cartel in helicopter (Level three)
