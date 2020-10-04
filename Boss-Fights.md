@@ -1,6 +1,12 @@
 ## Donald Trump:
 
+### About
+
 Big boss. Giant head. (Final level)
+
+### Moves
+
+### Quotes
 
 ## Cartel
 
