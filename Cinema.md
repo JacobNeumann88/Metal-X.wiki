@@ -2,7 +2,7 @@
 
 ### Introduction 
 
-The alien is flying towards earth talking to it's alien spouse. 
+The alien Daryl, is flying towards earth talking to it's spouse. 
 
 __Daryl__:  "Honey I can see earth from here"
 
@@ -14,41 +14,41 @@ __Daryl spouse__: " That was over 3 years ago"
 
 __Daryl__: " Well I know you have your concerns, but I for one trust them and am excited for what our technology can offer them."
 
-__Daryl spouse__: "Just be careful daryl, we don't know what these humans are capable of"
+__Daryl spouse__: "Just be careful Daryl, we don't know what these humans are capable of"
 
 Computer: "Approaching earths atmosphere"
 
 __Daryl__: "I will be, besides what's the worst that could happen, Oh! gotta go! about to enter the atmosphere!"
 
-__Daryl spouse__: "I love....(fades to radio static)".
+__Daryl Spouse__: "I love....(fades to radio static)".
 
-Skip to president pumpkin head in the war room
+**Skip to president pumpkin head in the war room**
 
-Aid: "Sir, we have an unidentified fly object entering the atmosphere"
+__Aid__: "Sir, we have an unidentified fly object entering the atmosphere"
 
-Prez: " Shoot it down"
+__Prez__: " Shoot it down"
 
-Military dude: "getting target"
+__Military dude__: "getting target"
 
-Aid: "But Sir, We're getting a transmission"
+__Aid__: "But Sir, We're getting a transmission"
 
-Prez: "I said open fire"
+__Prez__: "I said open fire"
 
-Aid: "Air, it could be friendly"
+__Aid__: "Air, it could be friendly"
 
-Military dude: "target acquired locking on"
+__Military dude__: "target acquired locking on"
 
-Prez: "Does anybody listen to me"
+__Prez__: "Does anybody listen to me"
 
 Transmission starts to play
  
 __Daryl__: "Greeting earthlings, I come in peace"
 
-Military dude: "Target locked awaiting your orders"
+__Military dude__: "Target locked awaiting your orders"
 
 __Daryl__: "I bring gifts of techolonogy and..... (transmission cut off by the prez)"
 
-Prez: "FIRE"
+__Prez__: "FIRE"
 
 Follow missiles that speed toward the space craft
 
@@ -60,15 +60,15 @@ Screen flickers back in
 
 __Daryl__: " Uuuugh what happened"
 
-Computer: "Heavy damage sustained to left wing, thruster, and engine compartment."
+__Computer__: "Heavy damage sustained to left wing, thruster, and engine compartment."
 
 __Daryl__: "What hit us?"
 
-Computer: "Cause of damage, human missile. You should have listened to your wife"
+__Computer__: "Cause of damage, human missile. You should have listened to your wife"
 
 __Daryl__: "What got knocked out"
 
-Computer: "My sensors are damaged, you will have to look yourself"
+__Computer__: "My sensors are damaged, you will have to look yourself"
 
 __Daryl__: "Thanks computer.
 
@@ -76,17 +76,17 @@ Daryl exits ship and begins ship examination.
 
 __Daryl__: " looks like I'll need a whole new wing, with a little love and gear rotation system I can fix the thruster, the engine needs a new focal prism and a way to jump start the fusion reaction" 
 
-Computer: " A sizeable nuclear fission reaction could start the engine"
+__Computer__: " A sizeable nuclear fission reaction could start the engine"
 
 __Daryl__: " Ok, now were am I gonna find these parts?"
 
-Computer: "Creating uplink to earth's satalite system, scanning earths internet network. Parts located, uploading coordinates via neural link"
+__Computer__: "Creating uplink to earth's satalite system, scanning earths internet network. Parts located, uploading coordinates via neural link"
 
 Camel wonders to Daryl's ship.
 
 __Daryl__: "What is this?"
 
-Computer: "I have identifed this as a camel, a species subservent to the human race."
+__Computer__: "I have identifed this as a camel, a species subservent to the human race."
 
 Camel licks Daryl
 
@@ -98,7 +98,7 @@ Camels face starts to melt and dies.
 
 __Daryl__: "OMG is it supposed to do that"
 
-Computer: "No Daryl. It appears the molecular structure of your saliva is corrosive to matter on earth.
+__Computer__: "No Daryl. It appears the molecular structure of your saliva is corrosive to matter on earth.
 
 Daryl mumbles and apology to the camel
 
@@ -106,7 +106,7 @@ Helicopter noise
 
 __Daryl__: "Now what is that"
 
-Computer: "Located several incoming human flying machines"
+__Computer__: "Located several incoming human flying machines"
 
 __Daryl__: "I'm saved, they must have sent a rescue party"
 
