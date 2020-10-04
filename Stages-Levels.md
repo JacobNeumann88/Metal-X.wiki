@@ -1,6 +1,7 @@
 # Level Outline
 
 There will be five stages total:
+
 1. Intro: Ship crash-lands cinematic, followed by quick tutorial to assess ship damage.
  
 Begin tutorial midway through part one of the introduction after being told to inspect his ship by his computer:
